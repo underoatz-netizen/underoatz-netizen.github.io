@@ -41,9 +41,8 @@
   </header>
 
   <main id="main" class="wrap">
-    <div class="hero-split">
-      <div class="hero-copy">
-        <span class="mono-meta">OZ Lab · Windows 10 และ 11 (x64)</span>
+    <section class="hero-center" aria-label="แนะนำ">
+        <span class="hero-pill">OZ Lab · Windows 10 และ 11 (x64)</span>
         <h1>OZ Lab</h1>
         <p class="lede">OZ Lab พัฒนาซอฟต์แวร์สำหรับ Windows ผลิตภัณฑ์ของเราคือ PikaPDF (เดิมชื่อ FastPDF) โปรแกรมบนเดสก์ท็อปสำหรับทำงานกับเอกสาร PDF และ PikaView (เดิมชื่อ OZ Image Viewer) โปรแกรมดูรูปภาพที่รวดเร็ว</p>
         <div class="hero-actions">
@@ -55,35 +54,31 @@
             <span>ดาวน์โหลด PikaPDF v0.5.1</span>
           </a>
         </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="screenshot-showcase">
+      <div class="hero-showcase">
           <figure class="screenshot-frame">
-            <img src="/assets/images/pikapdf-screenshot.webp" alt="หน้าต่างจริงของ PikaPDF v0.5.0 บน Windows ขณะเปิดเอกสาร PDF พร้อมแถบข้าง Thumbnails และแถบคำสั่ง Lucide" width="1104" height="692" loading="eager" decoding="async">
+            <img src="/assets/images/pikapdf-screenshot.webp" alt="หน้าต่างจริงของ PikaPDF v0.5.0 บน Windows ขณะเปิดเอกสาร PDF พร้อมแถบข้าง Thumbnails และแถบคำสั่ง Lucide" width="1104" height="692" loading="eager" fetchpriority="high" decoding="async">
             <figcaption class="screenshot-caption">
               <a href="/th/software/fastpdf/">PikaPDF (ภาพหน้าจอ v0.5.0)</a>
               <span class="screenshot-meta">PDFium · แถบข้างและหมึก</span>
             </figcaption>
           </figure>
           <figure class="screenshot-frame">
-            <img src="/assets/images/pikaview-screenshot.webp" alt="หน้าต่างจริงของ PikaView v0.1.2 บน Windows ขณะแสดงภาพถ่ายทะเลสาบเทือกเขาขนาด 1376 × 768 พร้อมแถบคำสั่ง Lucide โทนเข้ม" width="1104" height="692" loading="eager" decoding="async">
+            <img src="/assets/images/pikaview-screenshot.webp" alt="หน้าต่างจริงของ PikaView v0.1.2 บน Windows ขณะแสดงภาพถ่ายทะเลสาบเทือกเขาขนาด 1376 × 768 พร้อมแถบคำสั่ง Lucide โทนเข้ม" width="1104" height="692" loading="lazy" decoding="async">
             <figcaption class="screenshot-caption">
               <a href="/th/software/oz-image-viewer/">PikaView v0.1.2</a>
               <span class="screenshot-meta">Direct2D · 1376 × 768</span>
             </figcaption>
           </figure>
-        </div>
       </div>
-    </div>
+    </section>
 
     <section aria-labelledby="focus">
       <div class="section-head">
         <h2 id="focus">ผลิตภัณฑ์ของเรา</h2>
         <span class="mono-meta">ซอฟต์แวร์สำหรับ Windows 3 รายการ</span>
       </div>
-      <ul class="cards">
-        <li class="card">
+      <ul class="bento-grid" role="list">
+        <li class="card bento-wide">
           <div>
             <div class="card-head">
               <h3><a href="/th/software/fastpdf/">PikaPDF (เดิมชื่อ FastPDF)</a></h3>
@@ -103,7 +98,7 @@
             </a>
           </div>
         </li>
-        <li class="card">
+        <li class="card bento-side">
           <div>
             <div class="card-head">
               <h3><a href="/th/software/oz-image-viewer/">PikaView (เดิมชื่อ OZ Image Viewer)</a></h3>
@@ -123,7 +118,7 @@
             </a>
           </div>
         </li>
-        <li class="card">
+        <li class="card bento-full">
           <div>
             <div class="card-head">
               <h3><a href="/th/software/pikasnip/">PikaSnip</a></h3>
@@ -146,15 +141,49 @@
       </ul>
     </section>
 
+    <section aria-labelledby="principles">
+      <div class="section-head">
+        <h2 id="principles">สร้างมาเพื่อ Windows</h2>
+        <span class="mono-meta">หลักการพัฒนา</span>
+      </div>
+      <ul class="principles-grid" role="list">
+        <li class="principle-tile">
+          <h3>Windows 10 และ 11 (x64)</h3>
+          <p>โปรแกรมเดสก์ท็อปสำหรับเอกสาร PDF รูปภาพ และการจับภาพหน้าจอ</p>
+        </li>
+        <li class="principle-tile">
+          <h3>ไม่มีการติดตามผู้ใช้</h3>
+          <p>เว็บสถิต HTML และ CSS ไม่มี analytics หรือการเก็บข้อมูล</p>
+        </li>
+        <li class="principle-tile">
+          <h3>ยืนยันด้วย SHA-256</h3>
+          <p>เผยแพร่ผ่าน GitHub Releases พร้อมค่าแฮช SHA-256 ทุกแพ็กเกจ</p>
+        </li>
+        <li class="principle-tile">
+          <h3>ทำงานแบบออฟไลน์</h3>
+          <p>ใช้งานบนเครื่องโดยตรง รวมถึง OCR ไทย/อังกฤษออฟไลน์ 100% ใน PikaSnip</p>
+        </li>
+      </ul>
+    </section>
+
     <section aria-labelledby="status">
       <div class="section-head">
         <h2 id="status">สถานะปัจจุบัน</h2>
         <span class="mono-meta">ช่องทางเผยแพร่</span>
       </div>
-      <div class="callout">
-        <p><strong>PikaPDF 0.5.1 พร้อมใช้งานแล้ว</strong> เดิมชื่อ FastPDF รุ่นนี้เพิ่มธีมปรับตามระบบสำหรับโหมด Light, Dark และ High Contrast ของ Windows เผยแพร่บน GitHub Releases เป็นไฟล์ที่ยังไม่ได้ลงนาม Windows อาจแสดงคำเตือนด้านความปลอดภัยเมื่อคุณเปิดใช้งาน ซอร์สโค้ดยังคงเป็นส่วนตัว ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/fastpdf/downloads/">ดาวน์โหลด</a></p>
-        <p><strong>PikaView 0.1.2 พร้อมใช้งานแล้ว</strong> เป็นรุ่นที่เดิมชื่อ OZ Image Viewer เผยแพร่แพ็กเกจทางการสำหรับ Windows x64 ทั้งตัวติดตั้งและแบบพกพา พร้อมซอร์สโค้ดสำหรับส่วนประกอบ LGPL ซอร์สโค้ดส่วนแรกเปิดเผยสาธารณะบน GitHub ที่ <a href="https://github.com/underoatz-netizen/oz-image-viewer" rel="noopener noreferrer" target="_blank">underoatz-netizen/oz-image-viewer</a> ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/oz-image-viewer/downloads/">ดาวน์โหลด</a></p>
-        <p><strong>PikaSnip 0.1.0 พร้อมใช้งานแล้ว</strong> เผยแพร่บน GitHub Releases (<a href="https://github.com/underoatz-netizen/pikasnip" rel="noopener noreferrer" target="_blank">underoatz-netizen/pikasnip</a>) ทั้งไฟล์ Portable x64 ZIP (แนะนำ) และแพ็กเกจ MSIX แบบลงนามเองสำหรับทดสอบ ส่งเข้าหน้า Microsoft Store แล้ว — อยู่ระหว่างการตรวจสอบ ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/pikasnip/downloads/">ดาวน์โหลด</a></p>
+      <div class="status-grid">
+          <article class="status-card">
+            <h3>PikaPDF 0.5.1 พร้อมใช้งานแล้ว</h3>
+            <p>เดิมชื่อ FastPDF รุ่นนี้เพิ่มธีมปรับตามระบบสำหรับโหมด Light, Dark และ High Contrast ของ Windows เผยแพร่บน GitHub Releases เป็นไฟล์ที่ยังไม่ได้ลงนาม Windows อาจแสดงคำเตือนด้านความปลอดภัยเมื่อคุณเปิดใช้งาน ซอร์สโค้ดยังคงเป็นส่วนตัว ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/fastpdf/downloads/">ดาวน์โหลด</a></p>
+          </article>
+          <article class="status-card">
+            <h3>PikaView 0.1.2 พร้อมใช้งานแล้ว</h3>
+            <p>เป็นรุ่นที่เดิมชื่อ OZ Image Viewer เผยแพร่แพ็กเกจทางการสำหรับ Windows x64 ทั้งตัวติดตั้งและแบบพกพา พร้อมซอร์สโค้ดสำหรับส่วนประกอบ LGPL ซอร์สโค้ดส่วนแรกเปิดเผยสาธารณะบน GitHub ที่ <a href="https://github.com/underoatz-netizen/oz-image-viewer" rel="noopener noreferrer" target="_blank">underoatz-netizen/oz-image-viewer</a> ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/oz-image-viewer/downloads/">ดาวน์โหลด</a></p>
+          </article>
+          <article class="status-card">
+            <h3>PikaSnip 0.1.0 พร้อมใช้งานแล้ว</h3>
+            <p>เผยแพร่บน GitHub Releases (<a href="https://github.com/underoatz-netizen/pikasnip" rel="noopener noreferrer" target="_blank">underoatz-netizen/pikasnip</a>) ทั้งไฟล์ Portable x64 ZIP (แนะนำ) และแพ็กเกจ MSIX แบบลงนามเองสำหรับทดสอบ ตัวแอป PikaSnip มีให้ดาวน์โหลดบน <a href="https://apps.microsoft.com/detail/9PG899T27FBZ" rel="noopener noreferrer" target="_blank">Microsoft Store</a> เช่นกัน ดูไฟล์และค่าแฮช SHA-256 ได้ที่หน้า <a href="/th/software/pikasnip/downloads/">ดาวน์โหลด</a></p>
+          </article>
       </div>
     </section>
 
