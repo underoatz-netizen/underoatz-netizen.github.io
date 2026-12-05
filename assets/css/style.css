@@ -668,11 +668,6 @@ code {
   font-weight: 500;
 }
 
-.preview-tool svg {
-  width: 14px;
-  height: 14px;
-}
-
 .preview-hud {
   display: flex;
   flex-wrap: wrap;
