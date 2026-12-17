@@ -19,7 +19,7 @@ build step and no JavaScript.
 - **PikaView (formerly OZ Image Viewer)** — a Windows desktop image viewer for
   common still image formats, with fast first-image display, zoom and pan,
   folder navigation, non-destructive editing and printing. Current release:
-  `v0.1.2` for Windows x64.
+  `v0.2.0` for Windows x64.
   <https://ozlab.pages.dev/software/oz-image-viewer/>
 
 The site also has a Support page (<https://ozlab.pages.dev/support/>)
@@ -39,7 +39,7 @@ Product source and release files are kept outside this repository:
   on <https://ozlab.pages.dev/software/fastpdf/downloads/>.
 - **PikaView (formerly OZ Image Viewer)** — first-party source code is public
   at <https://github.com/underoatz-netizen/oz-image-viewer>. Release files
-  (`v0.1.2` for Windows x64) and corresponding LGPL component source are
+  (`v0.2.0` for Windows x64) and corresponding LGPL component source are
   linked on <https://ozlab.pages.dev/software/oz-image-viewer/downloads/>.
 
 For what can currently be downloaded, see the product pages on the site.
