@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PikaSnip User Guide &amp; FAQ — OZ Lab</title>
-  <meta name="description" content="User guide and FAQ for PikaSnip 0.1.1: screen capture, floating pin windows, offline Thai &amp; English OCR, keyboard shortcuts, local data paths, and installation notes.">
+  <meta name="description" content="User guide and FAQ for PikaSnip 0.2.0: screen capture, floating pin windows, offline Thai &amp; English OCR, keyboard shortcuts, local data paths, and installation notes.">
   <link rel="canonical" href="https://ozlab.pages.dev/software/pikasnip/guide/">
   <link rel="alternate" hreflang="en" href="https://ozlab.pages.dev/software/pikasnip/guide/">
   <link rel="alternate" hreflang="th" href="https://ozlab.pages.dev/th/software/pikasnip/guide/">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="OZ Lab">
   <meta property="og:title" content="PikaSnip User Guide &amp; FAQ — OZ Lab">
-  <meta property="og:description" content="How to use PikaSnip 0.1.1 on Windows x64: shortcuts, floating pins, offline Thai &amp; English OCR, storage paths, and FAQ.">
+  <meta property="og:description" content="How to use PikaSnip 0.2.0 on Windows x64: shortcuts, floating pins, offline Thai &amp; English OCR, storage paths, and FAQ.">
   <meta property="og:url" content="https://ozlab.pages.dev/software/pikasnip/guide/">
   <meta property="og:image" content="https://ozlab.pages.dev/assets/images/pikasnip-logo.png">
   <meta name="twitter:card" content="summary">
@@ -51,9 +51,9 @@
     </nav>
 
     <div class="page-intro">
-      <span class="mono-meta">Documentation · v0.1.1</span>
+      <span class="mono-meta">Documentation · v0.2.0</span>
       <h1>User guide &amp; FAQ</h1>
-      <p class="lede">How to capture, pin, annotate, pick colors, and run offline Thai &amp; English OCR with PikaSnip 0.1.1 for Windows x64, available on the <a href="/software/pikasnip/downloads/">Downloads</a> page.</p>
+      <p class="lede">How to capture, pin, annotate, pick colors, and run offline Thai &amp; English OCR with PikaSnip 0.2.0 for Windows x64, available on the <a href="/software/pikasnip/downloads/">Downloads</a> page.</p>
     </div>
 
     <nav class="page-toc" aria-label="On this page">
@@ -84,7 +84,7 @@
       </div>
       <div class="table-scroll">
         <table>
-          <caption class="muted">PikaSnip v0.1.1 default keyboard &amp; mouse shortcuts</caption>
+          <caption class="muted">PikaSnip v0.2.0 default keyboard &amp; mouse shortcuts</caption>
           <thead>
             <tr><th scope="col">Shortcut</th><th scope="col">Action</th></tr>
           </thead>
@@ -143,7 +143,7 @@
       </div>
 
       <h3 id="faq-portable-msix">Should I download the Portable ZIP or the MSIX package?</h3>
-      <p>For most users right now, download the <strong>Portable x64 ZIP</strong> from the <a href="/software/pikasnip/downloads/">Downloads</a> page: extract it and run <code>PikaSnip.exe</code> without installing any certificate. The MSIX file is a self-signed sideload test build that requires importing <code>PikaSnip_0.1.1.0_x64.cer</code> as Administrator into <code>LocalMachine\Root</code> and <code>LocalMachine\TrustedPeople</code>. PikaSnip is also available on the <a href="https://apps.microsoft.com/detail/9PG899T27FBZ" rel="noopener noreferrer" target="_blank">Microsoft Store</a>.</p>
+      <p>For most users right now, download the <strong>Portable x64 ZIP</strong> from the <a href="/software/pikasnip/downloads/">Downloads</a> page: extract it and run <code>PikaSnip.exe</code> without installing any certificate. The MSIX file is a self-signed sideload test build that requires importing <code>PikaSnip_0.2.0.0_x64.cer</code> as Administrator into <code>LocalMachine\Root</code> and <code>LocalMachine\TrustedPeople</code>. PikaSnip is also available on the <a href="https://apps.microsoft.com/detail/9PG899T27FBZ" rel="noopener noreferrer" target="_blank">Microsoft Store</a>.</p>
 
       <h3 id="faq-vcredist">Do I need to install Microsoft Visual C++ Redistributable?</h3>
       <p>No. <code>PikaSnip.exe</code> is linked statically (<code>/MT</code>) with zero dynamic CRT imports, and the package includes the 4 app-local MSVC x64 CRT DLLs required by <code>onnxruntime.dll</code> so clean Windows 10 and 11 systems work out of the box.</p>
